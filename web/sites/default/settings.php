@@ -4,6 +4,8 @@
  * Load services definition file.
  */
 $settings['container_yamls'][] = __DIR__ . '/services.yml';
+$settings['testing_package_manager'] = TRUE;
+
 
 /**
  * Include the Pantheon-specific settings file.
