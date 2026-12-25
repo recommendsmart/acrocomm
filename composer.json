@@ -27,12 +27,14 @@
         "drupal/auto_entitylabel": "^3.4",
         "drupal/belgrade": "^3.0",
         "drupal/byte": "^1",
+        "drupal/commerce": "*",
         "drupal/conditional_fields": "^4.0@alpha",
         "drupal/core-composer-scaffold": "^11.3",
         "drupal/core-project-message": "^11.3",
         "drupal/core-recipe-unpack": "^11.3",
         "drupal/core-recommended": "^11.3",
         "drupal/core-vendor-hardening": "^11.3",
+        "drupal/crm": "*",
         "drupal/cshs": "^4.0",
         "drupal/drupal_cms_accessibility_tools": "^2",
         "drupal/drupal_cms_ai": "^2",
@@ -41,11 +43,8 @@
         "drupal/drupal_cms_seo_tools": "^2",
         "drupal/drupal_cms_site_template_base": "^1@dev",
         "drupal/drupal_cms_starter": "^2",
-        "drupal/entitygroupfield": "^2.0@RC",
-        "drupal/entitygroupfield_lite": "^1.0@beta",
         "drupal/fpa": "^4.0",
-        "drupal/gcontent_moderation": "^3.0@beta",
-        "drupal/group": "^3.3",
+        "drupal/group": "4.0",
         "drupal/nodeaccess": "^2.0@alpha",
         "drupal/pantheon_advanced_page_cache": "^2.3.1",
         "drupal/paragraphs": "^1.20",
@@ -69,7 +68,7 @@
     "conflict": {
         "drupal/drupal": "*"
     },
-    "minimum-stability": "stable",
+    "minimum-stability": "beta",
     "prefer-stable": true,
     "config": {
         "allow-plugins": {
