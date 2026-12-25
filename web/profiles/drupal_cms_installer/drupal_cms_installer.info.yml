@@ -21,7 +21,7 @@ recipes:
 
   # The recipes to apply if the user doesn't choose a site template.
   default:
-    - drupal/drupal_cms_site_template_base
+    - drupal/byte
 
 # Explicitly provide an empty list of themes -- this prevents the installer from
 # injecting Stark into it.
