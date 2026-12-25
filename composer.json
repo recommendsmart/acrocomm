@@ -52,7 +52,7 @@
         "drupal/paragraphs": "^1.20",
         "drupal/profile": "^1.14",
         "drupal/pwa": "^2.1@beta",
-        "drupal/recipe_installer_kit": "^1.0.4",
+        "drupal/recipe_installer_kit": "*",
         "drupal/rules": "^4.0",
         "drupal/tac_lite": "^2.0",
         "drupal/token": "^1.17",
