@@ -54,6 +54,7 @@
         "drupal/rules": "^4.0",
         "drupal/tac_lite": "^2.0",
         "drupal/token": "^1.17",
+        "drupal/views_add_button": "^2.0@beta",
         "drupal/views_autocomplete_filters": "^2.0",
         "drupal/views_data_export": "^1.9",
         "drupal/webform": "@beta",
