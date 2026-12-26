@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "91b756652c8148883c73b078cb50344d",
+    "content-hash": "50647228f339d04190f06ae246860573",
     "packages": [
         {
             "name": "altcha-org/altcha",
@@ -1940,6 +1940,52 @@
             ],
             "time": "2026-10-19T17:53:57+00:00",
             "published-time": "2026-10-19T17:54:31+00:00"
+        },
+        {
+            "name": "drupal/add_content_by_bundle",
+            "version": "2.0.2",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/add_content_by_bundle.git",
+                "reference": "2.0.2"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/add_content_by_bundle-2.0.2.zip",
+                "reference": "2.0.2",
+                "shasum": "6cccf391719608ab7c5a7d76a74d003d8ad2c210"
+            },
+            "require": {
+                "drupal/core": "^10 || ^11 || ^12"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "2.0.2",
+                    "datestamp": "1791550801",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "mandclu",
+                    "homepage": "https://www.drupal.org/user/52136"
+                }
+            ],
+            "description": "Add Content by Bundle Views Area Plugin",
+            "homepage": "https://www.drupal.org/project/add_content_by_bundle",
+            "support": {
+                "source": "https://git.drupalcode.org/project/add_content_by_bundle",
+                "issues": "https://www.drupal.org/project/issues/add_content_by_bundle"
+            },
+            "published-time": "2026-10-09T12:59:40+00:00"
         },
         {
             "name": "drupal/address",
@@ -11502,6 +11548,78 @@
                 "source": "https://git.drupalcode.org/project/views_infinite_scroll"
             },
             "published-time": "2026-11-13T13:43:44+00:00"
+        },
+        {
+            "name": "drupal/views_linkarea",
+            "version": "2.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/views_linkarea.git",
+                "reference": "2.0.1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/views_linkarea-2.0.1.zip",
+                "reference": "2.0.1",
+                "shasum": "498ce5309d237d0b6849bc62d626a3fb2cf1149d"
+            },
+            "require": {
+                "drupal/core": "^9 || ^10 || ^11"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "2.0.1",
+                    "datestamp": "1724231946",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "agentrickard",
+                    "homepage": "https://www.drupal.org/user/20975"
+                },
+                {
+                    "name": "anybody",
+                    "homepage": "https://www.drupal.org/user/291091"
+                },
+                {
+                    "name": "grevil",
+                    "homepage": "https://www.drupal.org/user/3668491"
+                },
+                {
+                    "name": "jludwig",
+                    "homepage": "https://www.drupal.org/user/669258"
+                },
+                {
+                    "name": "kristofferwiklund",
+                    "homepage": "https://www.drupal.org/user/1524200"
+                },
+                {
+                    "name": "minoroffense",
+                    "homepage": "https://www.drupal.org/user/129088"
+                },
+                {
+                    "name": "pwolanin",
+                    "homepage": "https://www.drupal.org/user/49851"
+                }
+            ],
+            "description": "A Views area plugin to allow links as headers and footers for views.",
+            "homepage": "https://classic.drupal.org/project/views_linkarea",
+            "keywords": [
+                "Minimally maintained"
+            ],
+            "support": {
+                "source": "https://git.drupalcode.org/project/views_linkarea"
+            },
+            "published-time": "2024-08-21T09:18:54+00:00"
         },
         {
             "name": "drupal/webform",
